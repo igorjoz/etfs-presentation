@@ -1,0 +1,41 @@
+{
+  "etf_assets_usd_billions": 13373,
+  "registered_etfs": 4813,
+  "snapshot": "Year-end 2025",
+  "source": "ICI 2026 Fact Book, Figure 2.1",
+  "population": "U.S.-registered ETFs, including active and passive ETFs",
+  "fund_history": {
+    "source": "ICI 2026 Fact Book, Figure 2.5, p. 18",
+    "coverage": "U.S. long-term mutual funds and ETFs",
+    "exclusions": "Money market funds and commodity ETFs",
+    "unit": "Percent of total net assets and trillions of U.S. dollars",
+    "observations": [
+      {"year": 2010, "index": 19, "active": 81, "assets_trillion": 9.9},
+      {"year": 2015, "index": 28, "active": 72, "assets_trillion": 14.9},
+      {"year": 2020, "index": 40, "active": 60, "assets_trillion": 24.8},
+      {"year": 2025, "index": 52, "active": 48, "assets_trillion": 36.6}
+    ],
+    "index_assets_2025_trillion": 19.1
+  },
+  "stock_ownership": {
+    "source": "ICI 2026 Fact Book, Figure 2.6, p. 19",
+    "as_of": "2025-12-31",
+    "unit": "Percent of U.S. stock market capitalization",
+    "population": "Domestic equity mutual funds and ETFs compared with all other owners",
+    "index": 19,
+    "active": 11,
+    "other": 69,
+    "rounding": "Reported values total 99% because of rounding."
+  },
+  "monthly_snapshot": {
+    "as_of": "2026-10-31",
+    "published": "2026-11-30",
+    "source": "ICI, Total Net Assets Long-Term Mutual Funds and ETFs",
+    "source_url": "https://www.ici.org/research/stats/combined_active_index_1026",
+    "coverage": "U.S. long-term mutual funds and ETFs",
+    "exclusions": "Funds that invest primarily in other mutual funds",
+    "active_usd_billions": 18327.2,
+    "index_usd_billions": 21608.0,
+    "index_pct": 54.1
+  }
+}

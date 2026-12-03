@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Build outputs are local. Only the selected release and verification artifacts are tracked.
+/build/

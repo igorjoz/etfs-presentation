@@ -1,0 +1,143 @@
+{
+  "title": "When Algorithms Manage Trillions",
+  "subtitle": "The Technology Behind Passive Investing and Its Impact on Financial Markets",
+  "presenter": "Igor Józefowicz",
+  "reserve_seconds": 60,
+  "chapters": [
+    {"act": "Act I · The investor", "name": "One click", "beats": [
+      ["market", "What happens after you press Buy?", 21, 4.7],
+      ["scale", "When Algorithms Manage Trillions", 22, 4.0]
+    ]},
+    {"act": "Act I · The investor", "name": "What you own", "beats": [
+      ["compress", "One investment. Hundreds of companies.", 24, 3.8],
+      ["instrument", "What did you actually buy?", 18, 3.4],
+      ["transfer", "An existing share changes hands", 16, 3],
+      ["strategies", "Two strategies. Same market.", 24, 5.2],
+      ["diversification", "What if you pick the wrong winner?", 28, 6],
+      ["concentration-live", "Hundreds of companies. Unequal weights.", 27, 4.2]
+    ]},
+    {"act": "Act II · The machine", "name": "When the rules change", "beats": [
+      ["price", "A’s share price rises 25%", 20, 3.7],
+      ["zero", "The weights move together", 24, 5.1],
+      ["membership", "The index replaces D with E", 20, 4.2]
+    ]},
+    {"act": "Act II · The machine", "name": "Two prices", "beats": [
+      ["premium", "Two prices. One fund.", 24, 3],
+      ["create", "Why the gap can narrow", 32, 5.5]
+    ]},
+    {"act": "Act II · The machine", "name": "The cost of investing", "beats": [
+      ["compounding", "Small fees. Massive consequences.", 60, 7.7]
+    ]},
+    {"act": "Act III · The market", "name": "The risk stays", "beats": [
+      ["risk", "Efficient does not mean safe", 30, 6]
+    ]},
+    {"act": "Act III · The market", "name": "When many investors follow", "beats": [
+      ["crowd", "The rise of passive investing", 32, 5.7],
+      ["stock-market", "The denominator changes", 25, 5.5],
+      ["discovery", "Who discovers the price?", 26, 5.5],
+      ["basket-impact", "Can trading one basket move several stocks?", 26, 5.3]
+    ]},
+    {"act": "Act III · The market", "name": "The feedback loop", "beats": [
+      ["loop", "The market is an adaptive system", 25, 5.8],
+      ["close", "At scale, tracking can shape a market", 16, 4.1]
+    ]}
+  ],
+  "appendix": [
+    [
+      "tracking",
+      "Tracking error and tracking difference"
+    ],
+    [
+      "optimization",
+      "Inside the sampling optimizer"
+    ],
+    [
+      "proof",
+      "Why the weights move together"
+    ],
+    [
+      "accounting",
+      "Creation and redemption accounting"
+    ],
+    [
+      "ownership",
+      "Ownership and trading activity"
+    ],
+    [
+      "assumptions",
+      "The simulation contract"
+    ],
+    [
+      "sensitivity",
+      "Counterfactuals"
+    ],
+    [
+      "concentration",
+      "Concentration in a cap-weighted index"
+    ],
+    [
+      "incentives",
+      "Can passive investing become too large?"
+    ],
+    [
+      "research",
+      "What the evidence supports"
+    ],
+    [
+      "caps",
+      "Float-adjusted capitalization"
+    ],
+    [
+      "portfolio",
+      "Allocate one million dollars"
+    ],
+    [
+      "sampling",
+      "Hold fewer securities"
+    ],
+    [
+      "orders",
+      "A rule change generates orders"
+    ],
+    [
+      "redeem",
+      "Redemption at a discount"
+    ],
+    [
+      "engine",
+      "Portfolio engine architecture"
+    ],
+    [
+      "pulse",
+      "One news shock, one basket pulse"
+    ],
+    [
+      "comparison",
+      "Change one simulation parameter"
+    ],
+    [
+      "depth",
+      "Dollar flow meets market depth"
+    ],
+    [
+      "evidence",
+      "What the experiment explains"
+    ],
+    [
+      "references",
+      "References · institutions"
+    ],
+    [
+      "references2",
+      "References · academic research"
+    ]
+  ],
+  "slide_aliases": {
+    "question": "scale",
+    "objectives": "strategies",
+    "weights": "concentration-live",
+    "replace": "membership",
+    "pipeline": "loop",
+    "lessons": "close"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "fund_name": "Vanguard S&P 500 ETF",
+  "fund_ticker": "VOO",
+  "benchmark": "S&P 500",
+  "as_of": "2026-09-30",
+  "source": "Vanguard VOO fact sheet, p. 2",
+  "source_url": "https://fund-docs.vanguard.com/FA0968_MX.pdf?product-type=ETF#page=2",
+  "example_usd": 1000,
+  "selected_holdings": [
+    {"name": "NVIDIA", "ticker": "NVDA", "weight_bps": 840},
+    {"name": "Apple", "ticker": "AAPL", "weight_bps": 740},
+    {"name": "Microsoft", "ticker": "MSFT", "weight_bps": 580},
+    {"name": "Amazon", "ticker": "AMZN", "weight_bps": 370}
+  ]
+}

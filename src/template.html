@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Algorithms Manage Trillions</title>
+<style>
+/* MONTserrat */
+* { box-sizing:border-box; }
+html,body { margin:0; width:100%; height:100%; background:#080f1d; color:#f8fafc; font-family:Montserrat,Arial,sans-serif; font-variant-numeric:tabular-nums; }
+body { display:grid; place-items:center; overflow:hidden; }
+#stage { width:min(100vw,177.7777778vh); height:auto; display:block; }
+[data-buy] { cursor:pointer; }
+[data-buy]:focus-visible { outline:3px solid #f8fafc; outline-offset:6px; }
+.sr { position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+dialog { color:#f1f5f9; background:#101a2d; border:1px solid #38bdf8; border-radius:14px; padding:24px;
+  width:min(840px,94vw); max-height:90vh; box-shadow:0 12px 64px #0008; }
+dialog::backdrop { background:#080f1dec; }
+header { display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; }
+h1 { margin:0; font-size:24px; }
+#links { display:grid; grid-template-rows:repeat(10,auto); grid-auto-flow:column; gap:5px 16px; }
+button { font:inherit; cursor:pointer; padding:7px 10px; text-align:left; color:#f1f5f9; background:#142138;
+  border:1px solid #27394f; border-radius:5px; }
+button:focus-visible { outline:2px solid #38bdf8; color:#38bdf8; }
+@media(max-width:600px) { #links { display:flex; flex-direction:column; } }
+/* EXPLORE_STYLE */
+@page { size:16in 9in; margin:0; }
+.print { display:block; height:auto; overflow:visible; print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+.page { width:16in; height:9in; break-after:page; overflow:hidden; }
+.page:last-child { break-after:auto; }
+.page svg { width:100%; height:100%; display:block; }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" id="stage" viewBox="0 0 1600 900" role="group"></svg>
+<span id="status" class="sr" aria-live="polite"></span>
+<button id="mode-entry" type="button" aria-keyshortcuts="E">Explore</button>
+<main id="portrait" aria-label="Presentation">
+  <header class="portrait-head"><div style="width:100%"><div class="portrait-heading-line">
+    <p class="portrait-act" id="portrait-act"></p><p class="portrait-author" id="portrait-author"></p>
+  </div>
+    <progress class="portrait-progress" id="portrait-progress" aria-label="Presentation progress"></progress>
+  </div></header>
+  <article id="portrait-frame"></article>
+  <nav class="portrait-controls" aria-label="Slide controls">
+    <button type="button" data-story-prev>Previous</button><button type="button" data-story-next>Next</button>
+    <button type="button" data-story-menu>Chapters</button><button type="button" data-story-replay>Replay</button>
+    <button type="button" data-story-explore>Explore</button>
+  </nav>
+</main>
+<main id="explore" hidden aria-label="Explore the presentation">
+  <div class="explore-top">
+    <div><small id="explore-author"></small><h1>When Algorithms Manage Trillions</h1></div>
+    <a id="back-to-talk" href="#slide/market">Presentation mode</a>
+  </div>
+  <nav class="lab-nav" id="lab-nav" aria-label="Explore topics"></nav>
+  <article id="lab-body"></article>
+</main>
+<dialog id="menu" aria-labelledby="menu-title">
+  <header>
+    <h1 id="menu-title">Chapters and discussion</h1>
+    <div id="menu-actions">
+      <button id="menu-timer" type="button">Timer ↗</button>
+      <button id="menu-return" type="button" hidden>Return to talk</button>
+      <button id="menu-explore" type="button">Explore</button>
+      <button id="menu-close" type="button">Close</button>
+    </div>
+  </header>
+  <nav id="links"></nav>
+</dialog>
+<script>
+/* PRESENTATION_CODE */
+</script>
+</body>
+</html>

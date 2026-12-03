@@ -1,0 +1,8 @@
+# Preserve byte-for-byte checksums for the release artifacts.
+/README.md -text
+/assets/** -text
+/build/** -text
+/data/** -text
+/dist/** -text
+/presenter/** -text
+/research/** -text

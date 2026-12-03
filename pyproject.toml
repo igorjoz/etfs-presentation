@@ -1,0 +1,9 @@
+[project]
+name = "algorithms-manage-trillions"
+version = "1.0.0"
+description = "Offline animated academic presentation and deterministic finance models"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
